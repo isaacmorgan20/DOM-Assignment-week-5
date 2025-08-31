@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="h1">This is the heading</h1>
+    <h1>I have be a future</h1>
+    <h2>I learnt hard today </h2>
+    <h4>Pray for your enermies</h4>
+    <p>This is a long sentence </p>
+    <button onclick="change()">Press to change</button>
+    <button onclick="reset()">Reset</button>
+    <script>
+        // change one
+    document.getElementById("h1").innerHTML= "<u>Document Object Module.</u> <br> These text have been changed in this browser."
+    let next = document.getElementsByTagName("h1")[1]
+    next.innerHTML= "I will be a great person in future"
+    // change two
+    let to = document.getElementsByTagName("h2")[0]
+    to.innerHTML= "Education is important"
+    // change three
+    let me = document.getElementsByTagName("h4")[0]
+    me.innerHTML= "Forgive those who wrong you"
+    // four
+    let they = document.getElementsByTagName("p")[0]
+    they.innerHTML= "This is a short sentence"
+    // onclick event
+    function change(){
+        alert("This button has been pressed")
+        let v = document.getElementsByTagName("h4")[0]
+        v.innerHTML= "Learn more"
+    }
+    // onclick reset
+    function reset(){
+        alert("This will reset this")
+        let t = document.getElementsByTagName("h2")[0]
+        t.innerHTML= "You have reset this"
+    }
+    </script>
+    
+</body>
+</html>
